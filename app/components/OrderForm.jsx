@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-const PRODUCT_PRICE = 900;
+const PRODUCT_PRICE = 2200;
 const DELIVERY_CHARGE = 100;
 
 export default function OrderForm() {

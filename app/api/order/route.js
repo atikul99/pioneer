@@ -1,5 +1,5 @@
 // app/api/order/route.js
-const PRICE = 900;
+const PRICE = 2200;
 const DELIVERY = 100;
 const MAX_QTY = 20;
 
