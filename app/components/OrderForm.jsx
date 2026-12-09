@@ -92,7 +92,7 @@ export default function OrderForm() {
 
           <div className="border rounded-lg border-slate-200 p-3 text-sm space-y-3">
             <div className="flex justify-between items-center">
-              <span className="font-semibold">এলার্জি বিনাশ (১ ফাইল)</span>
+              <span className="font-semibold">পাইওনিয়ার P3355 (২ কেজি)</span>
               <div className="flex items-center gap-2">
                 <button
                   type="button"

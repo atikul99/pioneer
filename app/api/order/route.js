@@ -37,7 +37,7 @@ export async function POST(req) {
 নাম: ${name}
 মোবাইল: ${phone}
 ঠিকানা: ${address}
-পণ্য: এলার্জি বিনাশ × ${qty}
+পণ্য: পাইওনিয়ার P3355 × ${qty}
 সাবটোটাল: ৳${subtotal}
 ডেলিভারি: ৳${DELIVERY}
 সর্বমোট: ৳${total}
