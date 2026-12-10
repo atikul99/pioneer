@@ -132,10 +132,10 @@ export default function Home() {
             </table>
           </div>
           <div className="sm:flex-1">
-            <h2 className={`${notoSerif.className} text-4xl font-bold mb-2`}>চাষের সহজ নিয়ম</h2>
+            <h2 className={`${notoSerif.className} text-4xl font-bold mb-2`}>ভুট্টা চাষ পদ্ধতি</h2>
             <ol className="mb-4">
               <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">ভালো নিকাশযুক্ত জমি ভালোভাবে চাষ ও মই দিয়ে তৈরি করুন।</li>
-              <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">সারি থেকে সারি আনুমানিক ৬০ সেমি, গাছ থেকে গাছ ২০–২৫ সেমি দূরত্বে প্রতি গর্তে ১টি বীজ বপন করুন।</li>
+              <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">সারি থেকে সারি ২২-২৪ ইঞ্চি, গাছ থেকে গাছ ৯–১০ ইঞ্চি দূরত্বে প্রতি গর্তে ১টি বীজ বপন করুন।</li>
               <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">বীজ বপনের আগে জমিতে সার প্রয়োগ করুন এবং প্রয়োজনমতো সেচ দিন।</li>
               <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">আগাছা নিয়মিত পরিষ্কার করুন এবং পোকা-রোগ দেখলে দ্রুত ব্যবস্থা নিন।</li>
             </ol>
