@@ -1,5 +1,6 @@
 import { Noto_Serif_Bengali } from "next/font/google";
 import OrderForm from './components/OrderForm';
+import Footer from './components/Footer';
 import ProductJsonLd from "./components/ProductJsonLd";
 import Image from "next/image";
 
@@ -44,7 +45,7 @@ export default function Home() {
               <div className="w-full rotate-12">
                 <Image
                   src="/hero-img.png"
-                  alt="Website Banner"
+                  alt="পাইওনিয়ার P3355 হাইব্রিড ভুট্টা বীজের ২ কেজি প্যাকেট"
                   width={1200}
                   height={600}
                 />
@@ -65,7 +66,7 @@ export default function Home() {
             হাইব্রিড জাত, তাই প্রতিটি দানা একই মানের হয়।
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 border-t-3 border-orange-400">
-            <div className="pt-5 pb-5 border-b border-r border-orange-100">
+            <div className="pt-5 pb-5 border-b border-r border-[#d9e0c9]">
               <h3 className={`${notoSerif.className} mb-2 text-xl font-semibold`}>
                 উচ্চ ফলন সম্ভাবনা
               </h3>
@@ -74,7 +75,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="pt-5 pb-5 pl-5 border-b border-orange-100">
+            <div className="pt-5 pb-5 sm:pl-5 border-b border-[#d9e0c9]">
               <h3 className={`${notoSerif.className} mb-2 text-xl font-semibold`}>
                 নামী কোম্পানির বীজ
               </h3>
@@ -83,7 +84,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="pt-5 pb-5 border-b border-r border-orange-100">
+            <div className="pt-5 pb-5 border-b border-r border-[#d9e0c9]">
               <h3 className={`${notoSerif.className} mb-2 text-xl font-semibold`}>
                 সুষম গাছ ও ভুট্টা
               </h3>
@@ -91,7 +92,7 @@ export default function Home() {
                 গাছ ও ভুট্টার আকার প্রায় একরকম হওয়ায় সংগ্রহ সহজ।
               </p>
             </div>
-            <div className="pt-5 pb-5 pl-5 border-b border-orange-100">
+            <div className="pt-5 pb-5 sm:pl-5 border-b border-[#d9e0c9]">
               <h3 className={`${notoSerif.className} mb-2 text-xl font-semibold`}>
                 ফিড ও মিলের চাহিদা
               </h3>
@@ -106,50 +107,50 @@ export default function Home() {
       {/* Grow Section */}
 
       <section id="grow" className="pt-16 pb-16">
-        <div className="max-w-5xl mx-auto px-4 flex gap-15">
-          <div className="flex-1">
+        <div className="max-w-5xl mx-auto px-4 flex flex-wrap gap-15">
+          <div className="sm:flex-1 w-full">
             <h2 className={`${notoSerif.className} text-4xl font-bold mb-2`}>বীজের তথ্য</h2>
             <table className="w-full">
               <tbody>
                 <tr>
-                  <td className="text-slate-500 py-3 border-b border-slate-200">ব্র্যান্ড</td>
-                  <td className="py-3 border-b border-slate-200">পাইওনিয়ার</td>
+                  <td className="text-slate-500 py-3 border-b border-[#d9e0c9]">ব্র্যান্ড</td>
+                  <td className="py-3 border-b border-[#d9e0c9]">পাইওনিয়ার</td>
                 </tr>
                 <tr>
-                  <td className="text-slate-500 py-3 border-b border-slate-200">জাত</td>
-                  <td className="py-3 border-b border-slate-200">P3355 হাইব্রিড</td>
+                  <td className="text-slate-500 py-3 border-b border-[#d9e0c9]">জাত</td>
+                  <td className="py-3 border-b border-[#d9e0c9]">P3355 হাইব্রিড</td>
                 </tr>
                 <tr>
-                  <td className="text-slate-500 py-4 border-b border-slate-200">ফসল</td>
-                  <td className="py-4 border-b border-slate-200">ভুট্টা</td>
+                  <td className="text-slate-500 py-4 border-b border-[#d9e0c9]">ফসল</td>
+                  <td className="py-4 border-b border-[#d9e0c9]">ভুট্টা</td>
                 </tr>
                 <tr>
-                  <td className="text-slate-500 py-4 border-b border-slate-200">প্যাকেট</td>
-                  <td className="py-4 border-b border-slate-200">২ কেজি</td>
+                  <td className="text-slate-500 py-4 border-b border-[#d9e0c9]">প্যাকেট</td>
+                  <td className="py-4 border-b border-[#d9e0c9]">২ কেজি</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <div className="flex-1">
+          <div className="sm:flex-1">
             <h2 className={`${notoSerif.className} text-4xl font-bold mb-2`}>চাষের সহজ নিয়ম</h2>
             <ol className="mb-4">
-              <li className="py-3 pl-12 border-b border-slate-200 relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">ভালো নিকাশযুক্ত জমি ভালোভাবে চাষ ও মই দিয়ে তৈরি করুন।</li>
-              <li className="py-3 pl-12 border-b border-slate-200 relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">সারি থেকে সারি আনুমানিক ৬০ সেমি, গাছ থেকে গাছ ২০–২৫ সেমি দূরত্বে প্রতি গর্তে ১টি বীজ বপন করুন।</li>
-              <li className="py-3 pl-12 border-b border-slate-200 relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">বীজ বপনের আগে জমিতে সার প্রয়োগ করুন এবং প্রয়োজনমতো সেচ দিন।</li>
-              <li className="py-3 pl-12 border-b border-slate-200 relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">আগাছা নিয়মিত পরিষ্কার করুন এবং পোকা-রোগ দেখলে দ্রুত ব্যবস্থা নিন।</li>
+              <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">ভালো নিকাশযুক্ত জমি ভালোভাবে চাষ ও মই দিয়ে তৈরি করুন।</li>
+              <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">সারি থেকে সারি আনুমানিক ৬০ সেমি, গাছ থেকে গাছ ২০–২৫ সেমি দূরত্বে প্রতি গর্তে ১টি বীজ বপন করুন।</li>
+              <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">বীজ বপনের আগে জমিতে সার প্রয়োগ করুন এবং প্রয়োজনমতো সেচ দিন।</li>
+              <li className="py-3 pl-12 border-b border-[#d9e0c9] relative [counter-increment:s] before:content-[counter(s,bengali)] before:absolute before:left-0 before:top-[11px] before:w-8 before:h-8 before:rounded-full before:bg-green-600 before:text-white before:grid before:place-items-center before:font-bold before:text-base">আগাছা নিয়মিত পরিষ্কার করুন এবং পোকা-রোগ দেখলে দ্রুত ব্যবস্থা নিন।</li>
             </ol>
             <p className="text-base text-slate-500">এটি সাধারণ নির্দেশনা। সারের মাত্রা ও বপনের সময় আপনার এলাকার কৃষি কর্মকর্তার পরামর্শ অনুযায়ী ঠিক করুন।</p>
           </div>
         </div>
       </section>
 
-      {/* Order form (client component) */}
+      {/* Order form */}
 
       <OrderForm />
 
-      <footer className="bg-green-600 text-white/80 text-center text-sm py-4">
-        © ২০২৭ Urno IT. সর্বস্বত্ব সংরক্ষিত।
-      </footer>
+      {/* Footer */}
+
+      <Footer />
     </>
   );
 }
