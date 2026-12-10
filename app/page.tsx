@@ -1,5 +1,6 @@
 import { Noto_Serif_Bengali } from "next/font/google";
 import OrderForm from './components/OrderForm';
+import ProductJsonLd from "./components/ProductJsonLd";
 import Image from "next/image";
 
 const notoSerif = Noto_Serif_Bengali({
@@ -10,7 +11,7 @@ const notoSerif = Noto_Serif_Bengali({
 export default function Home() {
   return (
     <>
-
+      <ProductJsonLd />
       <div className="px-5 py-5 bg-green-700">
         <div className="max-w-5xl mx-auto text-right">
           <a
